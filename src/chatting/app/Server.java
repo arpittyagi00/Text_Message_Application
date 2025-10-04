@@ -166,7 +166,7 @@ public class Server implements ActionListener {
         new Server();
         
         try {
-            ServerSocket skt= new ServerSocket(6001);
+            ServerSocket skt= new ServerSocket(7001);
             while(true) {
                 Socket s = skt.accept();
                 DataInputStream din = new DataInputStream(s.getInputStream());

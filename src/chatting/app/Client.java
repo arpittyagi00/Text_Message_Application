@@ -161,7 +161,7 @@ public class Client implements ActionListener {
         new Client();
         
             try {
-                Socket s= new Socket("127.0.0.1",6001);
+                Socket s= new Socket("127.0.0.1",8001);
                 DataInputStream din = new DataInputStream(s.getInputStream());
                 dout = new DataOutputStream(s.getOutputStream());
                 
